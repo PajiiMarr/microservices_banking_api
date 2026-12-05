@@ -1,0 +1,9 @@
+{
+  "info": {"name": "SmartBank API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name": "Get Account", "request": {"method": "GET", "url": {"raw": "http://localhost:8000/accounts/1", "path": ["accounts", "1"]}}},
+    {"name": "Transfer", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}],
+      "body": {"mode": "raw", "raw": "{\"from_account\":1,\"to_account\":2,\"amount\":500}"},
+      "url": {"raw": "http://localhost:8000/transfer", "path": ["transfer"]}}}
+  ]
+}
